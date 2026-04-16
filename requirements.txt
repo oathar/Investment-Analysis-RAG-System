@@ -1,0 +1,8 @@
+pymupdf
+google-genai
+google-generativeai
+pymongo
+python-dotenv
+langchain-text-splitters
+streamlit
+numpy
